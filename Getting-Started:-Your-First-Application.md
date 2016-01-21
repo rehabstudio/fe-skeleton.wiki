@@ -84,7 +84,7 @@ document.querySelector('.js-test-button').addEventListener('click', function() {
 }, false);
 ```
 
-Now that we have source code in place we need to tell the skeleton where it is. Like CSS, go back into the configuration file (`run/config.js`) and look for `taskConfiguration.scripts.webpackSettings`. This is where we'll inform webpack of the bundle needing built. Add the following to the `entry` object:
+With source code in place we need to tell the skeleton where it is. Open the skeletons config file (`run/config.js`) and look for `taskConfiguration.scripts.webpackSettings`. This is where we'll inform webpack of the bundle needing built. Add the following to the `entry` object:
 
 ```
    main: './js/src/main.js'
