@@ -41,13 +41,13 @@ With this source file created lets get it copied into our `dist/` folder for ser
 gulp html;
 ```
 
-You should now see `dist/index.html` ready for serving. To serve your static files run the webserver via gulp with the following command:
+In your project folder a newly created `dist/` folder should have appeared with an `index.html` contained within it. To serve your static files simply run the webserver via gulp with the following command:
 
 ```
 gulp server;
 ```
 
-The gulp task should automatically start open your browser and navigate to the root of the dist folder, but if it hasn't, try visiting `http://localhost:4321`.
+The gulp task should automatically open a tab in your browser and navigate to `dist/` folder (serving the `index.html` by default), but if it hasn't try visiting `http://localhost:4321`.
 
 # CSS
 The skeleton has a gulp task to compile SASS into CSS. Let's start by having a stylesheet. Place the following code into `css/src/main.scss`:
