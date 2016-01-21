@@ -96,4 +96,4 @@ All that's left is to make the build tools compile the JS. You can do so with th
 gulp scripts;
 ```
 
-Congratulations; you've now compiled and served your own HTML, CSS and JS!
+Refresh the page in your browser again and you should be able to see the console logging as well as have some click interaction on the button. Congratulations; you've now compiled and served your own HTML, CSS and JS!
