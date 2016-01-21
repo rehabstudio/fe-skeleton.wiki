@@ -35,7 +35,7 @@ Add the following markup into `html/index.html`:
 </html>
 ```
 
-With this file created lets build our `dist/` folder so we can serve our files. Run the following command to copy your HTML:
+With this source file created lets get it copied into our `dist/` folder for serving. Run the following command to do so:
 
 ```
 gulp html;
