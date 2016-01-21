@@ -50,7 +50,7 @@ gulp server;
 The gulp task should automatically open a tab in your browser and navigate to a localhost URL and port that's being used to serve the `dist/` folder, but if it hasn't, examine the terminal output where you should see the URL to use.
 
 # CSS
-The skeleton has a gulp task to compile SASS into CSS. Let's start by having a stylesheet. Place the following code into `css/src/main.scss`:
+The skeleton has a gulp task to compile SCSS into CSS. Let's start by having a stylesheet. Place the following code into `css/src/main.scss`:
 
 ```
 html,
@@ -65,11 +65,11 @@ Now we need to make the skeleton aware that the stylesheet is there and needs co
 { sourceFilePath: './css/src/main.scss', outputFileName: 'main' }
 ```
 
-With the source styles in place, and the skeleton aware of the bundle needing build, let's tell it to build it:
+With the source file in place and the skeleton aware of the desired bundle, let's trigger the build:
 
 ```gulp styles;```
 
-If you refresh the page in the browser, you should see CSS styles taking effect.
+This will have compiled the styles and placed them into the `dist/` folder. If you refresh the page in your browser you should see CSS styles taking effect.
 
 # JS
 JavaScript functionality is bundled and minified via Webpack. Let's add some interaction to the page. Create `js/src/main.js` and add the following to it:
