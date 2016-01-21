@@ -47,7 +47,7 @@ In your project folder a newly created `dist/` folder should have appeared with 
 gulp server;
 ```
 
-The gulp task should automatically open a tab in your browser and navigate to `dist/` folder (serving the `index.html` by default), but if it hasn't try visiting `http://localhost:4321`.
+The gulp task should automatically open a tab in your browser and navigate to a localhost URL and port that's being used to serve the `dist/` folder, but if it hasn't, examine the terminal output where you should see the URL to use.
 
 # CSS
 The skeleton has a gulp task to compile SASS into CSS. Let's start by having a stylesheet. Place the following code into `css/src/main.scss`:
