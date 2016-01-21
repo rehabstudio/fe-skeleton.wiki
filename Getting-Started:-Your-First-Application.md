@@ -76,7 +76,7 @@ JavaScript functionality is bundled and minified via Webpack. Let's add some int
 
 ```
 setTimeout(() => {
-    console.info('Test log.');
+    console.info('Test log within an ES2015 arrow function.');
 }, 0);
 
 document.querySelector('.js-test-button').addEventListener('click', function() {
